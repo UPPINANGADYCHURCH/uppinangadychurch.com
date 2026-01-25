@@ -106,7 +106,7 @@
   background: #002850;
 }
 
-/* 🎉 EVENT DETAILS PAGE */
+/*  EVENT DETAILS PAGE */
 .event-details {
   max-width: 900px;
   margin: 50px auto;
@@ -140,6 +140,7 @@
   border-radius: 10px;
 }
 
+
 .event-details p {
   font-size: 1.1rem;
   color: #444;
@@ -155,6 +156,7 @@
 .event-details ul li {
   margin-bottom: 8px;
   color: #333;
+  list-style: disc;
   font-size: 1rem;
 }
 

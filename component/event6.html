@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../Assets/Images/logo2.png">
+    <title>Christmas Programme Celebrated at Uppinangady Parish-Our Lady Virgin of the Poor Church - Uppinangady</title>
+    <link rel="stylesheet" href="../Assets/css/event.css">
+    <link rel="stylesheet" href="../Assets/css/navbar.css">
+    <link rel="stylesheet" href="../Assets/css/footer.css">
+    <link rel="stylesheet" href="../Assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/SplitText.min.js"></script>
+
+    <style>
+        body {
+            background-color: white;
+        }
+
+        /* Loader Overlay */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        /* Circle spinner */
+        .spinner {
+            width: 120px;
+            height: 120px;
+            border: 8px solid #d1d5db;
+            border-top: 8px solid #EBCB90;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: spin 1s linear infinite;
+            position: relative;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Logo in center */
+        .loader img {
+            position: absolute;
+            width: 110px;
+            opacity: 0;
+            transform: scale(0.5);
+        }
+
+        /* Curtain panels */
+        .curtain {
+            position: fixed;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: #fff;
+            z-index: 9998;
+        }
+
+        .curtain.left {
+            left: 0;
+        }
+
+        .curtain.right {
+            right: 0;
+        }
+
+        /* Hide content initially */
+        body.loading .page-content {
+            visibility: hidden;
+        }
+
+        /* 🎉 EVENT GRID GALLERY */
+        .grid-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            /* flexible grid */
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .grid-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* keep aspect fill */
+            display: block;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Custom sizing for first 4 items */
+        .grid-item:nth-child(1) {
+            grid-column: span 2;
+            /* wider */
+        }
+
+        .grid-item:nth-child(2) {
+            grid-row: span 1;
+            /* taller */
+        }
+
+        .grid-item:nth-child(3) {
+            grid-row: span 2;
+            /* wider */
+        }
+
+        .grid-item:nth-child(4) {
+            grid-column: span 2;
+            /* taller */
+        }
+    </style>
+</head>
+
+<body class="loading">
+
+    <!-- Loader (auto-inserted by JS if you want) -->
+    <div class="loader">
+        <div class="spinner"></div>
+        <img src="../Assets/images/logo.png" alt="Church Logo">
+    </div>
+
+    <!-- Full Page Content -->
+    <div class="page-content">
+
+        <div id="navbar-container"></div>
+
+        <section class="event-details">
+            <h2>Christmas Programme Celebrated with Joy and Devotion at Uppinangady Parish</h2>
+            <div class="grid-gallery">
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(1).jpg" alt="Event 1"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(5).jpg" alt="Event 5"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(4).jpg" alt="Event 4"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(3).jpg" alt="Event 3"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(6).jpg" alt="Event 6"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(7).jpg" alt="Event 7"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(8).jpeg" alt="Event 8"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(9).jpeg" alt="Event 9"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event6(2).jpg" alt="Event 2"></div>
+            </div>
+
+            <div class="event-details">
+
+                <p>
+                    The Uppinangady parish celebrated Christmas with great devotion and festive spirit on 24th December
+                    2025 with a well-organised Christmas programme held in the church premises. The celebrations
+                    reflected unity, faith, and the hard work of the parish community, especially the ICYM youth
+                    members.
+                </p>
+                <p>
+                    In preparation for Christmas, the ICYM youth members constructed a beautiful Christmas crib within
+                    the church premises. Built with hearts full of excitement, love, and dedication, the crib took
+                    nearly a week to complete and drew admiration from parishioners for its creativity and effort.
+                </p>
+                <p>
+
+                    The Christmas Mass was celebrated at 7:30 p.m., preceded by melodious carol singing by the
+                    parishioners at 7:00 p.m. sharp, which set a prayerful and joyful tone for the evening. Following
+                    the Mass, a vibrant cultural programme was organised for the gathered faithful.
+                    The cultural programme began with a graceful prayer dance, invoking God's blessings. Mr. Vishal
+                    Pinto, President of ICYM, welcomed the gathering and highlighted the spirit of Christmas and
+                    togetherness. Prize distribution was then conducted for various games organised by ICYM in the weeks
+                    leading up to Christmas.
+                    A special moment of pride for the parish was the felicitation of Mr. Ajay Braggs, who successfully
+                    cleared the Navy SSB examination and joined the Indian Navy as a Permanent Commissioned Officer in
+                    the Executive Branch.
+                </p>
+                <p>
+                    The evening concluded with an entertaining cultural segment featuring eight dance performances and
+                    three skits, showcasing the talents of the parish youth and members. The programme ended on a joyful
+                    note, leaving the audience with cherished memories of a meaningful Christmas celebration.
+                </p>
+            </div>
+        </section>
+        <div id="footer-container"></div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script>
+        function runLoader() {
+            const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
+
+            // Loader logo entrance
+            tl.to(".loader img", { duration: 1, scale: 1, opacity: 1 })
+                .to(".loader", { duration: 0.8, opacity: 0, pointerEvents: "none", delay: 0.5 })
+                .call(() => {
+                    document.querySelector(".loader").remove();
+                    document.body.classList.remove("loading");
+                })
+
+                // Curtain reveal effect
+                .to(".curtain.left", { x: "-100%", duration: 1 }, "-=0.2")
+                .to(".curtain.right", { x: "100%", duration: 1 }, "<")
+                .call(() => {
+                    document.querySelectorAll(".curtain").forEach(el => el.remove());
+                });
+        }
+
+        window.addEventListener("load", runLoader);
+    </script>
+    <script>
+        fetch("../component/navbar.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("navbar-container").innerHTML = html;
+
+                const script = document.createElement("script");
+                script.src = "../Assets/js/navbar.js";
+                script.onload = () => {
+                    window.initNavbar();
+                };
+                document.body.appendChild(script);
+            });
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(html => document.getElementById("footer-container").innerHTML = html);
+    </script>
+
+</body>
+
+</html>

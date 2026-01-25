@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../Assets/Images/logo2.png">
+    <title>Ekvott 2025-Our Lady Virgin of the Poor Church - Uppinangady</title>
+    <link rel="stylesheet" href="../Assets/css/event.css">
+    <link rel="stylesheet" href="../Assets/css/navbar.css">
+    <link rel="stylesheet" href="../Assets/css/footer.css">
+    <link rel="stylesheet" href="../Assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/SplitText.min.js"></script>
+
+    <style>
+        body {
+            background-color: white;
+        }
+
+        /* Loader Overlay */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        /* Circle spinner */
+        .spinner {
+            width: 120px;
+            height: 120px;
+            border: 8px solid #d1d5db;
+            border-top: 8px solid #EBCB90;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: spin 1s linear infinite;
+            position: relative;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Logo in center */
+        .loader img {
+            position: absolute;
+            width: 110px;
+            opacity: 0;
+            transform: scale(0.5);
+        }
+
+        /* Curtain panels */
+        .curtain {
+            position: fixed;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: #fff;
+            z-index: 9998;
+        }
+
+        .curtain.left {
+            left: 0;
+        }
+
+        .curtain.right {
+            right: 0;
+        }
+
+        /* Hide content initially */
+        body.loading .page-content {
+            visibility: hidden;
+        }
+
+        /* 🎉 EVENT GRID GALLERY */
+        .grid-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            /* flexible grid */
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .grid-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* keep aspect fill */
+            display: block;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Custom sizing for first 4 items */
+        .grid-item:nth-child(1) {
+            grid-column: span 2;
+            /* wider */
+        }
+
+        .grid-item:nth-child(2) {
+            grid-row: span 1;
+            /* taller */
+        }
+
+        .grid-item:nth-child(3) {
+            grid-row: span 2;
+            /* wider */
+        }
+
+        .grid-item:nth-child(4) {
+            grid-column: span 2;
+            /* taller */
+        }
+    </style>
+</head>
+
+<body class="loading">
+
+    <!-- Loader (auto-inserted by JS if you want) -->
+    <div class="loader">
+        <div class="spinner"></div>
+        <img src="../Assets/images/logo.png" alt="Church Logo">
+    </div>
+
+    <!-- Full Page Content -->
+    <div class="page-content">
+
+        <div id="navbar-container"></div>
+
+        <section class="event-details">
+            <h2>ICYM Uppinangady’s “Ekvott 2025” Unites Parish Through Tradition, Culture, and Games.</h2>
+            <div class="grid-gallery">
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(1).jpeg" alt="Event 1"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(10).jpeg" alt="Event 10"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(5).jpg" alt="Event 5"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(4).jpg" alt="Event 4"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(3).jpg" alt="Event 3"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(6).jpeg" alt="Event 6"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(7).jpeg" alt="Event 7"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(8).jpeg" alt="Event 8"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(9).jpeg" alt="Event 9"></div>
+                <div class="grid-item"><img src="../Assets/Images/Events/event5(2).jpg" alt="Event 2"></div>
+            </div>
+
+            <div class="event-details">
+
+                <p>
+                    The ICYM Uppinangady unit successfully hosted its annual parish gathering, "Ekvott 2025," on Sunday,
+                    December 7, bringing together parishioners of all ages for a day of tradition, and fun. The event,
+                    held in the Church premises immediately after the 7:30 a.m mass.
+                    The day kicked off with a cultural demonstration, showcasing the traditional Roce ceremony.
+                    Parishioners who had undergone training in Voviyo last month sung Voviyo and vers, setting a
+                    celebratory and traditional tone for the half-hour demonstration.
+                    Following the cultural event, the formal stage program began, hosted by Vinush Dsouza.
+                    The event was graced by several key parish dignitaries:
+                    </p>
+                    <ul>
+                        <li>Rev. Fr. Jerald Dsouza, Parish Priest and Director, ICYM Uppinangady.</li>
+                        <li>Mr. Maxim Lobo, Parish Vice-President.</li>
+                        <li>Wilfred Dsouza, Parish Secretary.</li>
+                        <li>Mr. Naveen Braggs, ICYM Animato.</li>
+                        <li>Sr. Gracy, Convent Superior.</li>
+                        <li>Mr. Vishal Pinto, President, ICYM Uppinangady.</li>
+                        <li> Ajay Braggs, Joint Secretary, ICYM Uppinangady.</li>
+                    </ul>
+                    <p>
+                    Mr. Vishal Pinto, ICYM President, extended a warm welcome to all the dignitaries and the entire
+                    gathering. The assembly was then addressed by Fr. Jerald Dsouza and Mr. Maxim Lobo, who spoke on the
+                    importance of community gathering.
+                    The formal inauguration was a highlight, featuring the launch of the event banner and the hoisting
+                    of the flag. This was immediately followed by a high-energy flash mob performed by the ICYM members.
+                    The core focus of "Ekvot 2025" was uniting the parishioners through interactive activities. The ICYM
+                    unit conducted an impressive selection of over 40 games tailored for every age group, ensuring
+                    involvement from the youngest to the eldest members of the parish.
+                    Refreshments were provided during the games, and a wholesome lunch was served for all participants
+                    and parishioners.
+                    A successful day of joyous activities was concluded around 2:30 p.m.
+
+                </p>
+            </div>
+        </section>
+        <div id="footer-container"></div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script>
+        function runLoader() {
+            const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
+
+            // Loader logo entrance
+            tl.to(".loader img", { duration: 1, scale: 1, opacity: 1 })
+                .to(".loader", { duration: 0.8, opacity: 0, pointerEvents: "none", delay: 0.5 })
+                .call(() => {
+                    document.querySelector(".loader").remove();
+                    document.body.classList.remove("loading");
+                })
+
+                // Curtain reveal effect
+                .to(".curtain.left", { x: "-100%", duration: 1 }, "-=0.2")
+                .to(".curtain.right", { x: "100%", duration: 1 }, "<")
+                .call(() => {
+                    document.querySelectorAll(".curtain").forEach(el => el.remove());
+                });
+        }
+
+        window.addEventListener("load", runLoader);
+    </script>
+    <script>
+        fetch("../component/navbar.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("navbar-container").innerHTML = html;
+
+                const script = document.createElement("script");
+                script.src = "../Assets/js/navbar.js";
+                script.onload = () => {
+                    window.initNavbar();
+                };
+                document.body.appendChild(script);
+            });
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(html => document.getElementById("footer-container").innerHTML = html);
+    </script>
+
+</body>
+
+</html>
