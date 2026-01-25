@@ -134,6 +134,18 @@
             grid-column: span 2;
             /* taller */
         }
+        @media (max-width: 600px) {
+  .grid-gallery {
+    grid-template-columns: 1fr; /* full width */
+    padding: 10px;
+  }
+
+  .grid-item {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
     </style>
 </head>
 
