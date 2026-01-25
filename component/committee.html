@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../Assets/Images/logo2.png">
+    <title>Association-Our Lady Virgin of the Poor Church - Uppinangady</title>
+    <link rel="stylesheet" href="../Assets/css/association.css">
+    <link rel="stylesheet" href="../Assets/css/navbar.css">
+    <link rel="stylesheet" href="../Assets/css/footer.css">
+    <link rel="stylesheet" href="../Assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/SplitText.min.js"></script>
+
+    <style>
+        span.one,
+        span.two {
+            width: 100%;
+            height: 3px;
+            background: black;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        /* Loader Overlay */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        /* Circle spinner */
+        .spinner {
+            width: 120px;
+            height: 120px;
+            border: 8px solid #d1d5db;
+            border-top: 8px solid #EBCB90;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: spin 1s linear infinite;
+            position: relative;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Logo in center */
+        .loader img {
+            position: absolute;
+            width: 110px;
+            opacity: 0;
+            transform: scale(0.5);
+        }
+
+        /* Curtain panels */
+        .curtain {
+            position: fixed;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: #fff;
+            z-index: 9998;
+        }
+
+        .curtain.left {
+            left: 0;
+        }
+
+        .curtain.right {
+            right: 0;
+        }
+
+        /* Hide content initially */
+        body.loading .page-content {
+            visibility: hidden;
+        }
+
+        /* Page Heading */
+        .page-heading {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 100px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #004080;
+            position: relative;
+        }
+
+        .page-heading::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 5px;
+            background: #004080;
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+
+
+        /* Single Image */
+        .single-image-wrapper {
+            max-width: 900px;
+            margin: 0 auto 40px;
+            padding: 0 20px;
+        }
+
+        .single-image-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body class="loading">
+
+    <!-- Loader (auto-inserted by JS if you want) -->
+    <div class="loader">
+        <div class="spinner"></div>
+        <img src="../Assets/images/logo.png" alt="Church Logo">
+    </div>
+
+    <!-- Full Page Content -->
+    <div class="page-content">
+        <div id="navbar-container"></div>
+        <h2 class="page-heading">New Parish Committee</h2>
+
+        <div class="single-image-wrapper">
+            <img src="../Assets//Images//committe.jpg" alt="New Parish committee">
+        </div>
+
+        <div id="footer-container"></div>
+    </div>
+    <script>
+        function runLoader() {
+            const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
+
+            // Loader logo entrance
+            tl.to(".loader img", { duration: 1, scale: 1, opacity: 1 })
+                .to(".loader", { duration: 0.8, opacity: 0, pointerEvents: "none", delay: 0.5 })
+                .call(() => {
+                    document.querySelector(".loader").remove();
+                    document.body.classList.remove("loading");
+                })
+                .to(".curtain.left", { x: "-100%", duration: 1 }, "-=0.2")
+                .to(".curtain.right", { x: "100%", duration: 1 }, "<")
+                .call(() => {
+                    document.querySelectorAll(".curtain").forEach(el => el.remove());
+                });
+        }
+
+        window.addEventListener("load", runLoader);
+
+        // Accordion toggle
+        document.querySelectorAll(".collapsible-header").forEach(header => {
+            header.addEventListener("click", () => {
+                const parent = header.parentElement;
+                parent.classList.toggle("active");
+            });
+        });
+
+        // Load navbar
+        fetch("navbar.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("navbar-container").innerHTML = html;
+
+                const script = document.createElement("script");
+                script.src = "../Assets/js/navbar.js";
+                script.onload = () => {
+                    window.initNavbar();
+                };
+                document.body.appendChild(script);
+            });
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(html => document.getElementById("footer-container").innerHTML = html);
+    </script>
+</body>
+
+</html>

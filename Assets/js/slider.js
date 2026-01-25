@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", function () {
     `<h1 class="slider-head1">OUR LADY VIRGIN OF THE POOR CHURCH</h1><h2 class="slider-head2">UPPINANGADY</h2><h3 class="slider-head3">OPP UPPINANGADY GOVT P U COLLAGE</h3><h3 class="slider-head3">UPPINANGADY VILLAGE AND POST PUTTUR TALUK DK-574241</h3>`,
     `<h1 class="slider-head1">OUR LADY VIRGIN OF THE POOR CHURCH</h1><h2 class="slider-head2">UPPINANGADY</h2><h3 class="slider-head3">OPP UPPINANGADY GOVT P U COLLAGE</h3><h3 class="slider-head3">UPPINANGADY VILLAGE AND POST PUTTUR TALUK DK-574241</h3>`,
     `<h1 class="slider-head1">Church Associations</h1><a href="/component/association.html" class="slide-btn">know more </a>`,
+    `<h1 class="slider-head1">New Parish committee</h1><a href="/component/committee.html" class="slide-btn">know more </a>`,
   ];
 
   const navItems = Array.from(document.querySelectorAll(".nav-item"));
